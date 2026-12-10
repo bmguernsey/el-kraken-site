@@ -108,6 +108,9 @@ section{padding:70px 0}
 .pickup-box .booking{margin-top:6px;font-weight:700;color:var(--wood-dark)}
 .phone-big{display:inline-block;background:var(--coral);color:#fff;font-weight:800;font-size:clamp(1.2rem,2.6vw,1.6rem);
   padding:12px 22px;border-radius:999px;text-decoration:none;white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.cart-box{margin-top:18px;border-color:var(--sea)}
+.phone-sea{background:var(--sea)}
+.info .pickup-line.cart-line{background:#e3f6f8}
 .phone-big small{display:block;font-size:.75rem;font-weight:600;opacity:.95;text-align:center}
 .tel{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 .info .pickup-line{background:#fff3d6;border-radius:10px;padding:10px 12px;margin-top:4px}
