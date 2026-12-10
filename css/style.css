@@ -111,6 +111,18 @@ section{padding:70px 0}
 .cart-box{margin-top:18px;border-color:var(--sea)}
 .phone-sea{background:var(--sea)}
 .info .pickup-line.cart-line{background:#e3f6f8}
+.port-row{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;margin-top:22px;align-items:stretch}
+.port-photo{margin:0;background:var(--foam);padding:10px 10px 12px;border-radius:6px;box-shadow:var(--shadow);transform:rotate(-1deg)}
+.port-photo img{width:100%;border-radius:3px}
+.port-photo figcaption{font-size:.9rem;margin-top:8px;text-align:center;color:var(--wood-dark)}
+.booking-card{background:var(--foam);border:4px dashed var(--wood);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px}
+.booking-card p{margin:0}
+.booking-card .btn{margin-top:10px}
+img.brian{width:170px;height:170px;object-fit:cover;object-position:50% 25%;border-radius:50%;box-shadow:0 0 0 5px var(--sea-light)}
+.booking-name{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:1.5rem;color:var(--deep)}
+.booking-mini{display:flex;align-items:center;gap:12px;margin-top:8px}
+.booking-mini img.brian{width:76px;height:76px;flex:none;box-shadow:0 0 0 3px var(--sea-light)}
 .phone-big small{display:block;font-size:.75rem;font-weight:600;opacity:.95;text-align:center}
 .tel{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 .info .pickup-line{background:#fff3d6;border-radius:10px;padding:10px 12px;margin-top:4px}
@@ -145,6 +157,7 @@ footer a{color:var(--sand)}
   .nav{order:3;width:100%;justify-content:center;padding-bottom:8px}
   .logo-link span{font-size:1.4rem}
   .pickup-box{grid-template-columns:1fr;text-align:center}
+  .port-row{grid-template-columns:1fr}
   .pickup-box .icon{display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
